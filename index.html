@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | AI-Driven Highway Management</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">LUMINA</div>
+        <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#tech">Technology</a></li>
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#docs">Documentation</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Revolutionizing Highway Lighting Infrastructure</h1>
+            <p>Solving NHAI's critical challenges of delayed fault detection and massive energy waste through predictive AI and IoT integration. [cite: 2, 3]</p>
+            <div class="hero-stats">
+                <div class="stat-box"><strong>85%</strong><br>Energy Savings </div>
+                <div class="stat-box"><strong>95%</strong><br>AI Accuracy </div>
+                <div class="stat-box"><strong>18 Mo</strong><br>ROI Period </div>
+            </div>
+            <button class="cta-btn">Explore Dashboard</button>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <h2>Smart Monitoring Features </h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Interactive GIS Mapping </h3>
+                <p>Live visualization using Mapbox integration. Status color coding: Green (Healthy), Red (Fault). </p>
+            </div>
+            <div class="card">
+                <h3>Instant Alerts </h3>
+                <p>Accident detection triggers emergency lighting protocols and full brightness mode automatically. </p>
+            </div>
+            <div class="card">
+                <h3>Adaptive Dimming </h3>
+                <p>Dynamic lumen output based on real-time vehicle density to eliminate flickering. </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech" class="tech-stack">
+        <h2>Enterprise-Grade AI Stack </h2>
+        <div class="tech-grid">
+            <div class="tech-item">
+                <span class="num">01</span>
+                <h4>LSTM Neural Networks</h4>
+                <p>Processes temporal traffic data to optimize dimming schedules. </p>
+            </div>
+            <div class="tech-item">
+                <span class="num">02</span>
+                <h4>LoRaWAN IoT Mesh</h4>
+                <p>Long-range wireless connectivity without cellular dependency. </p>
+            </div>
+            <div class="tech-item">
+                <span class="num">03</span>
+                <h4>Edge Computing Nodes</h4>
+                <p>On-pole AI processors for instant light response without cloud latency. </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact" class="carbon-calculator">
+        <h2>Calculate Your Highway's Carbon Impact </h2>
+        <div class="calc-container">
+            <div class="input-group">
+                <label>Highway Length (km):</label>
+                <input type="number" id="kmInput" placeholder="Enter distance" oninput="calculateImpact()">
+            </div>
+            <div class="result-display">
+                <div class="res-item">
+                    <span id="co2Val">0</span>T
+                    <p>Annual CO2 Savings </p>
+                </div>
+                <div class="res-item">
+                    <span id="creditsVal">$0</span>
+                    <p>Potential Carbon Credit Revenue </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Lumina transforms highway lighting into intelligent, revenue-generating infrastructure. </p>
+        <button class="cta-btn">Download Full Proposal </button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
